@@ -36,4 +36,4 @@ Abra o Lumina e comece a cultivar o seu dia.
 
 Como este é o nosso primeiro lançamento público, o seu feedback é vital. Encontrou um bug ou tem uma ideia brilhante? Sinta-se à vontade para abrir uma Issue neste repositório.
 
-Powered by Vertis ✦ Construído para mentes focadas.
+Powered by Vertis - Construído para mentes focadas.
