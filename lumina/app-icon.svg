@@ -1,0 +1,18 @@
+<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024">
+    <rect width="100" height="100" rx="24" fill="#022c22" />
+    <g transform="translate(-30, -26) scale(1.6)">
+        <path d="M 50 30 C 50 30, 60 17, 66 24 C 66 24, 58 32, 50 30 Z" fill="#34D399" />
+        <path d="M30 60 C30 30, 70 30, 70 60 C75 80, 60 90, 50 90 C40 90, 25 80, 30 60 Z" fill="url(#bodyGradient)" />
+        <circle cx="42" cy="50" r="3" fill="#064E3B" />
+        <circle cx="58" cy="50" r="3" fill="#064E3B" />
+        <ellipse cx="35" cy="55" rx="4" ry="2" fill="#34D399" opacity="0.6" />
+        <ellipse cx="65" cy="55" rx="4" ry="2" fill="#34D399" opacity="0.6" />
+        <path d="M48 56 Q50 58 52 56" stroke="#064E3B" stroke-width="1.5" stroke-linecap="round" fill="none" />
+    </g>
+    <defs>
+        <linearGradient id="bodyGradient" x1="0" y1="0" x2="0" y2="1">
+            <stop stop-color="#D1FAE5" />
+            <stop offset="1" stop-color="#6EE7B7" />
+        </linearGradient>
+    </defs>
+</svg>
